@@ -106,9 +106,9 @@ def choose(legal):
  for s in legal:
   m,v=pm(s);ms.append((m,v,s))
  if len(ms)==1:return ms[0][2]
- T={};KL=[0]*129;H=[0]*1024;order=ms[:];best=ms[0];d=1
+ T={};KL=[0]*129;H=[0]*1024;order=ms[:];best=ms[0];d=1;N=0
  while True:
-  C=10**9 if d==1 else 12000;N=0;AB=0;al=-100001;sc=[]
+  C=10**9 if d==1 else 12000;AB=0;al=-100001;sc=[]
   for m,v,s in order:
    u=(B,W,K,Q);make(m,v);w=-neg(d-1,-100001,-al,1);B,W,K,Q=u
    if AB:break
